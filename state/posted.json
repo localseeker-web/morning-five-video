@@ -1,9 +1,4 @@
 {
-  "2026-11-04": {
-    "ncrnow": {
-      "rendered_only": true
-    }
-  },
   "2026-11-05": {
     "ncrnow": {
       "rendered_only": true
@@ -145,6 +140,11 @@
     }
   },
   "2026-12-05": {
+    "ncrnow": {
+      "rendered_only": true
+    }
+  },
+  "2026-12-06": {
     "ncrnow": {
       "rendered_only": true
     }
